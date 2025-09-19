@@ -1,0 +1,19 @@
+# Screenshots Directory
+
+Place your Jenkins CI/CD project screenshots here:
+
+## Required Screenshots:
+- jenkins-server-Screenshot.png
+- security-group-8080-Screenshot.png
+- jenkins-fronpage-Screenshot.png
+- installing-jenkins-plugging-Screenshot.png
+- publish-over-ssh-installing-Screenshot.png
+- jenkins-dashboard-Screenshot.png
+- creating-jenkin-crendentials-for-git-Screenshot.png
+- adding-ssh-private-key-Screenshot.png
+- freestyle-project-creation-jenkins-Screenshot.png
+- webhook-build-trigger-success-Screenshot.png
+- webhook-creation-Screenshot.png
+- first-build-success-Screenshot.png
+- deploy-to-nfs-shh-build-suces-Screenshot.png
+- conssole-output-ssh-deployment-Screenshot.png
